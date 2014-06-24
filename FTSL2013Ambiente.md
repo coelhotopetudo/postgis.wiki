@@ -1,3 +1,5 @@
+Anotações e utilitários para montagem do ambiente para FTSL 2013.
+
 # instalacao a partir dos pacotes locais
 * precisa adicionar o repositorios e executar o apt-get update para que os pacotes sejam conhecidos
 * aceitar a instalação de pacotes que não foram autenticados
