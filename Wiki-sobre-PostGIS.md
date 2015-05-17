@@ -2,7 +2,7 @@ Bem vindo(a) à wiki sobre PostGIS!
 
 ***
 
-Sinta-se livre para corrigir e adicionar conteúdo a essa wiki.
+Sinta-se livre para colaborar com conteúdo dessa wiki.
 
 
 ***
